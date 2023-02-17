@@ -1,1 +1,0 @@
-I just finish 2 exercise on exercism.org
