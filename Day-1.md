@@ -22,8 +22,8 @@ Yeah its still very simple and basic and it start getting harder when I learn ne
 
 
 Exercism:
-Concept: 19/34 
-Exercise: 20/137
+* Concept: 19/34 
+* Exercise: 20/137
 
 
 
