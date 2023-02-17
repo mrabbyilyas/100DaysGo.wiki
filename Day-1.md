@@ -20,10 +20,9 @@ Until now the concept or the things that i learn is
 
 Yeah its still very simple and basic and it start getting harder when I learn new concept but I'm sure when its getting harder it means I am in progress
 
-
-Exercism:
-* Concept: 19/34 
-* Exercise: 20/137
+> Exercism:
+> > * Concept: 19/34 
+> > * Exercise: 20/137
 
 
 
