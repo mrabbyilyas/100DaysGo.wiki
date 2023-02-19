@@ -17,9 +17,9 @@ My solution
 
 Time spend: ± 1 hour
 
-Exercism:
-
-Concept: 20/34
-Exercise: 20/137
-
 note: I still see community solution when I am reaching my limit, but I am still recode the code, not literally copy and paste it
+
+> Exercism:
+
+> Concept: 20/34
+> Exercise: 20/137
