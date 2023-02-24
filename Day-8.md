@@ -4,6 +4,8 @@ Now lets get back on track, i tried the Isogram Exercise once again, but i got s
 
 The concept that I learned or use today
 1. Rune
+2. Map
+3. Range
 
 New Things that I Learned:
 * 
