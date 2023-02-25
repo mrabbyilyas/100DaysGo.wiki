@@ -8,18 +8,12 @@ The concept that I learned or use today
 3. Range
 
 New Things that I Learned:
-* 
+* Rune its just like int32
 
+My solution: -
 
-My solution
-1. 
+Time spend: 20 Menit
 
-Time spend: 
-
-note: 
-
-What next:
-1. 
 
 > Exercism:
 > * Concept: 24/34 
