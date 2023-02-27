@@ -1,6 +1,6 @@
 Date: 25 February 2023
 
-Now is the fifth day, today I want to review my understanding with range and type concept, its because I still lot of question to ask, and I will get mentored by `W8CYE`
+Now is the ninth day, today I want to learn some new concept namely Rune
 
 The concept that I learned or use today
 1. Rune
@@ -8,9 +8,10 @@ The concept that I learned or use today
 
 New Things that I Learned:
 * in range, like `x := range newString` the x will be store a rune of the newString, so x can be compared with rune or using in switch case, with case is a rune
+* rune its just like a int32, its only store 1 symbol/alphabet/string(read poin above)
 
 My solution
-1.
+1. Logs, Logs, Logs! https://exercism.org/tracks/go/exercises/logs-logs-logs/solutions/mrabbyilyas 
 
 Time spend: 120 Minutes
 
